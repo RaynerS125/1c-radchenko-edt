@@ -1,0 +1,19 @@
+
+# EDT workspace
+.metadata/
+
+# 1C databases and backups
+*.1CD
+*.1cd
+*.dt
+*.lgd
+*.lgf
+*.lck
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
