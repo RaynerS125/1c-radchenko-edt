@@ -3,7 +3,7 @@
   <name>Услуги</name>
   <synonym>
     <key>ru</key>
-    <value>Услуги</value>
+    <value>Бытовые услуги</value>
   </synonym>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="59815ef0-8708-464d-afc9-cbc19ab5812a"/>
   <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="a54da066-3e05-440f-9e54-e352d9db6e4f"/>
@@ -39,4 +39,14 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Бухгалтерия</subsystems>
+  <subsystems>Subsystem.ОказаниеУслуг</subsystems>
+  <subsystems>Subsystem.Предприятие</subsystems>
+  <subsystems>Subsystem.РасчетЗарплаты</subsystems>
+  <subsystems>Subsystem.УчетМатериалов</subsystems>
+  <commonPictures>CommonPicture.Бухгалтерия</commonPictures>
+  <commonPictures>CommonPicture.ОказаниеУслуг</commonPictures>
+  <commonPictures>CommonPicture.Предприятие</commonPictures>
+  <commonPictures>CommonPicture.РасчетЗарплаты</commonPictures>
+  <commonPictures>CommonPicture.УчетМатериалов</commonPictures>
 </mdclass:Configuration>
