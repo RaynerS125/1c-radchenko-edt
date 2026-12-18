@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="64e8265e-965c-4a55-a45e-9171a46ef845">
+  <producedTypes>
+    <objectType typeId="59fb5459-ced8-4f9d-96e9-f1460f929058" valueTypeId="27f6b4e0-beca-4f91-9af0-f7d0fe7541f8"/>
+    <refType typeId="fdddc6c9-61ea-4f6a-9758-2df200100ef4" valueTypeId="4ed4e191-8017-4a86-8e3a-7b78303b114d"/>
+    <selectionType typeId="2d70157b-04e1-45c1-b5bb-da8ed9fbc5ab" valueTypeId="7e3c0969-4831-406b-b1ad-975d2baa23c2"/>
+    <listType typeId="14cf056f-be01-487a-9c4b-ccdb08e140e8" valueTypeId="9123c033-637d-4d3a-8e4a-98c7a47ad2f4"/>
+    <managerType typeId="f066df5b-58e4-4fba-9105-53a72ef650d8" valueTypeId="758776f1-af6d-42d7-8ae0-02968d177379"/>
+  </producedTypes>
+  <name>Склады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Склады.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Склады.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Склад</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="3eb9f813-13cc-488c-b58a-e7bdad69d0d7">
+      <name>Основной</name>
+      <description>Основной</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
