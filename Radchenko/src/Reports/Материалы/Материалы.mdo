@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a18c920c-bccc-41fe-b5d6-711998cffefa">
+  <producedTypes>
+    <objectType typeId="1e5c99cd-f3cf-4e08-bd78-f710f5dbc689" valueTypeId="b09c89b4-5b3c-4a8f-b8f5-f4e8532609a0"/>
+    <managerType typeId="906db9b7-091a-40cf-8e62-ca628f2e505d" valueTypeId="e2e35bd8-6926-4d24-871e-2439a05d6a4f"/>
+  </producedTypes>
+  <name>Материалы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Материалы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Материалы.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="dccab6c7-0acc-48bb-a0d7-350a5fb526b3">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
